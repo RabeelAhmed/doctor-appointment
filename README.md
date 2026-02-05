@@ -128,4 +128,4 @@ Distributed under the ISC License. See `LICENSE` for more information.
 
 ---
 
-Developed with ❤️ by Your Name / Team
+Developed with ❤️ by [Rabeel Ahmed](https://github.com/RabeelAhmed)
