@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans bg-slate-50 text-textColor overflow-x-hidden transition-colors duration-300;
+  }
+  .dark body {
+    @apply bg-slate-900 text-slate-300;
+  }
+  .dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
+    @apply text-slate-100;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-headingColor font-bold;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-[1440px] mx-auto px-5;
+  }
+  
+  .glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    @apply rounded-2xl shadow-lg transition-all duration-300;
+  }
+  .dark .glass-card {
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .btn {
+    @apply py-[12px] px-[28px] rounded-[50px] font-[600] text-[16px] transition-all duration-300 active:scale-95;
+  }
+
+  .btn-primary {
+    @apply bg-primaryColor text-white hover:shadow-lg hover:shadow-blue-200;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primaryColor/20 transition-all;
+  }
+  .dark .input-field {
+    @apply bg-slate-800 border-slate-700 text-slate-200;
+  }
+}
